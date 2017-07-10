@@ -1,0 +1,1 @@
+**UNIDAD 4: **Consolidación Aduanera. Describir el procedimiento de consolidación, beneficios y procesos según Ley Orgánica de Aduanas y su Reglamento. Aduanamiento-Desaduanamiento
