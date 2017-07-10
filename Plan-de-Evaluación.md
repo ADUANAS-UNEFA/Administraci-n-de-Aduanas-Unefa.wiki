@@ -1,3 +1,4 @@
+
 SEMANA 4:
 Fecha: 	18-07-17
 Nota: 25% de la materia - Valor 5 puntos	
@@ -6,6 +7,7 @@ UNIDAD I: La Empresa. Organización  y Características. Indicar los Factores qu
 UNIDAD II: Las  Aduanas en Venezuela. Su Estructura. Describir la estructura Aduanal bajo las consideraciones Legales de la LOA y su reglamento incluyendo normativas de otras instituciones gubernamentales vinculadas.	
 **Estrategia Evaluativa:** Dibujo Geográfico. Indicando la ubicación de las distintas aduanas en el territorio venezolano	
 ..........................................................................................................................
+
 SEMANA 8
 Fecha: 	03-10-17
 Nota: 25% de la materia - Valor 5 puntos	
@@ -13,6 +15,7 @@ Contenido a Evaluar:
 Unidad 3: El Comercio Internacional. Exportación e Importación. Conocer los procesos de Importación y Exportación en las Aduanas Venezolanas según la LOA y su Reglamento		
 **Estrategia Evaluativa:**Portafolio Empresarial con formatos  
 ..........................................................................................................................
+
 SEMANA 11
 Fecha: 	26-10-17
 Nota: 25% de la materia - Valor 5 puntos	
@@ -20,6 +23,7 @@ Contenido a Evaluar:
 UNIDAD 4: Consolidación Aduanera. Describir el procedimiento de consolidación, beneficios y procesos según LOA y su Reglamento. 	
 **Estrategia Evaluativa: Mándala	
 ..........................................................................................................................
+
 SEMANAS: 13 y 14
 Fechas: 	
 07-11-17
