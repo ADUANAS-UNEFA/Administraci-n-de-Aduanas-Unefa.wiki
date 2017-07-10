@@ -1,4 +1,8 @@
 Welcome a la materia: Administración-de-Aduanas-Unefa (wiki)
 
-La materia forma parte de una electiva que debe ser cubierta dentro del pensum educativo de la Carrera de Contaduría Pública.Corresponde al 6to semestre.
+La materia forma parte de una electiva que debe ser cubierta dentro del pensum educativo de la Carrera de Contaduría Pública.
+Corresponde al 6to semestre.
+
 Para ello es necesario haber aprobado la Materia: Comercio Internacional, ya que presenta como requerimientos tener conocimientos mínimos básicos del movimiento comercial entre países y su respectivo intercambio.
+
+
