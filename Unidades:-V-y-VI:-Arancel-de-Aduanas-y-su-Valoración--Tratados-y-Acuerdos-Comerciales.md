@@ -1,0 +1,3 @@
+**UNIDAD 5:** Arancel de Aduanas y Valoración. El Arancel de Aduanas: Conocer su Concepto e identificar productos o mercancías según las secciones y capítulos del Código Arancelario.  Valoración Aduanera y su Implicación. Estudiar la Tramitación Aduanera. Técnicas para valorar la mercancía, estructura de la valoración y los diferentes métodos utilizados. (Mercancías idénticas, similares entre otras. 
+
+**UNIDAD 6:**  Tratados y Acuerdos Internacionales. Integración Económica y Comercial: Procesos Administrativos legales de los Convenios Internacionales-
